@@ -18,7 +18,7 @@ public void onEnable() {
 ```
 
 How to check if the plugin is enabled but not required.
-```˙java
+```java
 public void onEnable() {
     useSimpleHolograms = Bukkit.getPluginManager().isPluginEnabled("SimpleHolograms");
     // ...
